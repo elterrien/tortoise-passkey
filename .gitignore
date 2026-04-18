@@ -1,4 +1,5 @@
 /site/
+/dist/
 .idea
 .claude
 .venv
